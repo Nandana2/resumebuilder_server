@@ -1,0 +1,56 @@
+{
+  "resumes": [
+    {
+      "id": "261a",
+      "firstname": "Manu",
+      "lastname": "Krishna",
+      "location": "calicut",
+      "email": "manu@gmail.com",
+      "phone": 9876543210,
+      "github": "http://github.com/manu",
+      "education": {
+        "course": "MSC CS",
+        "college": "ABC college",
+        "university": "calicut",
+        "passout": "2023"
+      },
+      "job": {
+        "role": "developer intern",
+        "company": "microsoft",
+        "location": "banglore",
+        "duration": "16 months"
+      },
+      "skills": [
+        "REACT.JS",
+        "EXPRESS.JS,NODE.JS"
+      ],
+      "summary": "iam a dedicated employee "
+    },
+    {
+      "id": "621b",
+      "firstname": "Anu",
+      "lastname": "Krishna",
+      "location": "calicut",
+      "email": "anu@gmail.com",
+      "phone": 9876973210,
+      "github": "http://github.com/anu",
+      "education": {
+        "course": "MSC CS",
+        "college": "ABC college",
+        "university": "calicut",
+        "passout": "2023"
+      },
+      "job": {
+        "role": "developer intern",
+        "company": "microsoft",
+        "location": "banglore",
+        "duration": "16 months"
+      },
+      "skills": [
+        "REACT.JS",
+        "EXPRESS.JS,NODE.JS"
+      ],
+      "summary": "iam a dedicated employee "
+    }
+  ]
+}
